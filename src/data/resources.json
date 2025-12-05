@@ -1,0 +1,86 @@
+[
+  {
+    "id": "calculus-foundations",
+    "title": "Calculus Foundations",
+    "description": "Step-by-step introduction to limits, derivatives, and integrals with interactive checkpoints.",
+    "category": "Textbook",
+    "download": "/resources/calculus-foundations.pdf",
+    "content": [
+      "Limits, derivatives, and integrals describe change. This primer builds intuition with visual cues before introducing notation.",
+      "Use the checkpoints at the end of every chapter to self-evaluate and revisit tricky sections quickly."
+    ]
+  },
+  {
+    "id": "physics-ref-guide",
+    "title": "Physics Reference Guide",
+    "description": "A concise formula sheet that covers mechanics, electricity, and modern physics constants.",
+    "category": "Reference",
+    "download": "/resources/physics-reference.pdf",
+    "content": [
+      "Each section is color-coded so you can pair concepts with relevant diagrams in your notebook.",
+      "Pin this PDF in your tablet reader for instant recall during practice sessions."
+    ]
+  },
+  {
+    "id": "history-notes",
+    "title": "Modern World History Notes",
+    "description": "Chronological notes that blend timelines with key perspectives and quick summaries.",
+    "category": "Notes",
+    "download": "/resources/history-notes.pdf",
+    "content": [
+      "Focus on cause-effect relationships. Every module ends with an 'If/Then' recap that makes essays easier to frame."
+    ]
+  },
+  {
+    "id": "data-structures-lab",
+    "title": "Data Structures Lab Manual",
+    "description": "Hands-on walkthroughs for stacks, queues, trees, and graphs in JavaScript.",
+    "category": "Textbook",
+    "download": "/resources/data-structures.pdf",
+    "content": [
+      "Pair each concept with the code snippets in the appendix to reinforce implementation details.",
+      "Observe the complexity tables to justify your approach during lab vivas."
+    ]
+  },
+  {
+    "id": "chemistry-quiz-pack",
+    "title": "Organic Chemistry Quiz Pack",
+    "description": "15 timed quizzes covering mechanisms, reagents, and reaction patterns.",
+    "category": "Quiz",
+    "download": "/resources/chemistry-quizzes.pdf",
+    "content": [
+      "Each quiz mirrors the board-exam blueprint. Review the hints page after completing every set."
+    ]
+  },
+  {
+    "id": "design-notes",
+    "title": "Human-Centered Design Notes",
+    "description": "Field notes on personas, journey maps, and prototyping checklists.",
+    "category": "Notes",
+    "download": "/resources/design-notes.pdf",
+    "content": [
+      "Use the prototyping checklist before every design critique to keep conversations focused."
+    ]
+  },
+  {
+    "id": "ai-reference",
+    "title": "AI Math Reference",
+    "description": "Probability, statistics, and linear algebra reminders for ML coursework.",
+    "category": "Reference",
+    "download": "/resources/ai-reference.pdf",
+    "content": [
+      "Bookmark the norm identities and gradient shortcuts to speed up derivations."
+    ]
+  },
+  {
+    "id": "algebra-practice",
+    "title": "Algebra Practice Marathon",
+    "description": "A spiral set of practice quizzes ranging from linear equations to conic sections.",
+    "category": "Quiz",
+    "download": "/resources/algebra-practice.pdf",
+    "content": [
+      "Track your attempts with the built-in progress log to stay honest about revisions."
+    ]
+  }
+]
+
